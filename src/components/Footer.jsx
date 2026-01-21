@@ -28,11 +28,11 @@ const Footer = () => {
   ]
 
   const socialLinks = [
-    { name: 'LinkedIn', icon: '/static/icons/linkedin_outline.svg', href: '#' },
-    { name: 'Twitter', icon: '/static/icons/twitter_outline.svg', href: '#' },
-    { name: 'Instagram', icon: '/static/icons/instagram_outline.svg', href: '#' },
-    { name: 'Facebook', icon: '/static/icons/fb_outline.svg', href: '#' },
-    { name: 'YouTube', icon: '/static/icons/yt_outline.svg', href: '#' },
+    { name: 'LinkedIn', icon: '/icons/linkedin_outline.svg', href: '#' },
+    { name: 'Twitter', icon: '/icons/twitter_outline.svg', href: '#' },
+    { name: 'Instagram', icon: '/icons/instagram_outline.svg', href: '#' },
+    { name: 'Facebook', icon: '/icons/fb_outline.svg', href: '#' },
+    { name: 'YouTube', icon: '/icons/yt_outline.svg', href: '#' },
   ]
 
   return (
@@ -44,7 +44,7 @@ const Footer = () => {
           <div className="lg:col-span-1">
             <div className="flex items-center space-x-3 mb-4">
               <img 
-                src="/static/icons/security_icon.svg" 
+                src="/icons/security_icon.svg" 
                 alt="Entersoft" 
                 className="h-10 w-10"
               />

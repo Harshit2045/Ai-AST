@@ -12,27 +12,27 @@ const MlAst = () => {
     {
       title: 'Credit Scoring & Financial Risk',
       description: 'Risk engines making critical financial decisions',
-      icon: '/static/icons/bar_chart.svg',
+      icon: '/icons/bar_chart.svg',
     },
     {
       title: 'Fraud Detection',
       description: 'Transaction monitoring and anomaly detection',
-      icon: '/static/icons/security_icon.svg',
+      icon: '/icons/security_icon.svg',
     },
     {
       title: 'Recommendation Systems',
       description: 'Personalization and content ranking platforms',
-      icon: '/static/icons/light_bulb_blue.svg',
+      icon: '/icons/light_bulb_blue.svg',
     },
     {
       title: 'Pricing & Forecasting',
       description: 'Optimization models for business decisions',
-      icon: '/static/icons/tuner.svg',
+      icon: '/icons/tuner.svg',
     },
     {
       title: 'Anomaly Detection',
       description: 'SOC, IoT, and industrial monitoring systems',
-      icon: '/static/icons/target.svg',
+      icon: '/icons/target.svg',
     },
   ]
 
@@ -40,31 +40,31 @@ const MlAst = () => {
     {
       title: 'Evasion Attacks',
       description: 'Crafted inputs bypass detection systems',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
       severity: 'High',
     },
     {
       title: 'Data Poisoning',
       description: 'Training/inference data manipulation',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
       severity: 'Critical',
     },
     {
       title: 'Model Extraction',
       description: 'Inference abuse and model theft',
-      icon: '/static/icons/lock_blue.svg',
+      icon: '/icons/lock_blue.svg',
       severity: 'High',
     },
     {
       title: 'Feature Manipulation',
       description: 'Bias amplification and adversarial features',
-      icon: '/static/icons/code.svg',
+      icon: '/icons/code.svg',
       severity: 'Medium',
     },
     {
       title: 'Privacy Leakage',
       description: 'Training data exposure and inference attacks',
-      icon: '/static/icons/lock_blue.svg',
+      icon: '/icons/lock_blue.svg',
       severity: 'Critical',
     },
   ]
@@ -73,22 +73,22 @@ const MlAst = () => {
     {
       title: 'Inference API Controls',
       description: 'Access controls and input validation',
-      icon: '/static/icons/lock_blue.svg',
+      icon: '/icons/lock_blue.svg',
     },
     {
       title: 'Rate Limits & Cost Safety',
       description: 'Prevent abuse and cost exhaustion',
-      icon: '/static/icons/stopwatch.svg',
+      icon: '/icons/stopwatch.svg',
     },
     {
       title: 'Traceability & Logging',
       description: 'Audit trails and decision tracking',
-      icon: '/static/icons/doc.svg',
+      icon: '/icons/doc.svg',
     },
     {
       title: 'Audit-Ready Evidence',
       description: 'Compliance documentation and reports',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
   ]
 
@@ -96,22 +96,22 @@ const MlAst = () => {
     {
       phase: '1. Model Analysis',
       description: 'Understand model architecture and decision boundaries',
-      icon: '/static/icons/tuner.svg',
+      icon: '/icons/tuner.svg',
     },
     {
       phase: '2. Adversarial Testing',
       description: 'Systematic evasion and manipulation attempts',
-      icon: '/static/icons/target.svg',
+      icon: '/icons/target.svg',
     },
     {
       phase: '3. Data Pipeline Review',
       description: 'Training data integrity and feature engineering',
-      icon: '/static/icons/chain_blue.svg',
+      icon: '/icons/chain_blue.svg',
     },
     {
       phase: '4. Inference Security',
       description: 'API security and output validation',
-      icon: '/static/icons/lock_blue.svg',
+      icon: '/icons/lock_blue.svg',
     },
   ]
 
@@ -120,14 +120,14 @@ const MlAst = () => {
       {/* Hero Section */}
       <section className="px-6 md:px-12 lg:px-24 py-20 bg-dark-blue relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
-          <img src="/static/icons/tuner.svg" alt="" className="absolute top-10 right-10 w-64 h-64 animate-pulse" />
-          <img src="/static/icons/target.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48 animate-pulse delay-1000" />
+          <img src="/icons/tuner.svg" alt="" className="absolute top-10 right-10 w-64 h-64 animate-pulse" />
+          <img src="/icons/target.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48 animate-pulse delay-1000" />
         </div>
         <div className="absolute inset-0 bg-gradient-to-br from-dark-blue via-dark-blue to-darker-blue"></div>
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="bg-blue/20 p-2 rounded-lg">
-              <img src="/static/icons/light_bulb_blue.svg" alt="ML AST" className="w-10 h-10" />
+              <img src="/icons/light_bulb_blue.svg" alt="ML AST" className="w-10 h-10" />
             </div>
             <p className="text-blue font-semibold text-lg">ML AST — Machine Learning Application Security Testing</p>
           </div>
@@ -155,8 +155,8 @@ const MlAst = () => {
       {/* What is ML AST */}
       <section className="px-6 md:px-12 lg:px-24 py-20 bg-darker-blue relative overflow-hidden">
         <div className="absolute inset-0 opacity-5">
-          <img src="/static/icons/tuner.svg" alt="" className="absolute top-10 right-10 w-64 h-64" />
-          <img src="/static/icons/target.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48" />
+          <img src="/icons/tuner.svg" alt="" className="absolute top-10 right-10 w-64 h-64" />
+          <img src="/icons/target.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48" />
         </div>
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="grid md:grid-cols-2 gap-12 items-start">
@@ -170,7 +170,7 @@ const MlAst = () => {
               </p>
               <div className="bg-dark-blue/50 border border-blue/30 rounded-lg p-6 relative overflow-hidden group">
                 <div className="absolute top-0 right-0 opacity-10 group-hover:opacity-20 transition-opacity">
-                  <img src="/static/icons/question_mark_blue.svg" alt="" className="w-32 h-32" />
+                  <img src="/icons/question_mark_blue.svg" alt="" className="w-32 h-32" />
                 </div>
                 <p className="text-white/90 text-lg relative z-10">
                   It answers one critical question: <span className="text-blue font-semibold text-xl">Can your ML system be manipulated to make the wrong decision?</span>

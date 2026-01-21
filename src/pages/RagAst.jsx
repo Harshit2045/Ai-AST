@@ -12,27 +12,27 @@ const RagAst = () => {
     {
       title: 'Retriever & Context Pipeline Abuse',
       description: 'Testing retrieval manipulation, context poisoning, and pipeline bypass techniques',
-      icon: '/static/icons/chain_blue.svg',
+      icon: '/icons/chain_blue.svg',
     },
     {
       title: 'Vector Database Security',
       description: 'Embedding leaks, access control gaps, and unauthorized data access',
-      icon: '/static/icons/lock_blue.svg',
+      icon: '/icons/lock_blue.svg',
     },
     {
       title: 'Data Poisoning',
       description: 'Malicious document ingestion and training data manipulation',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
     },
     {
       title: 'Prompt Injection',
       description: 'Direct and indirect prompt injection attacks on RAG systems',
-      icon: '/static/icons/code.svg',
+      icon: '/icons/code.svg',
     },
     {
       title: 'Inference Misuse',
       description: 'Unsafe output generation driven by corrupted context',
-      icon: '/static/icons/target.svg',
+      icon: '/icons/target.svg',
     },
   ]
 
@@ -40,58 +40,58 @@ const RagAst = () => {
     {
       title: 'AI Threat Model',
       description: 'Comprehensive attack surface mapping',
-      icon: '/static/icons/security_icon.svg',
+      icon: '/icons/security_icon.svg',
     },
     {
       title: 'RAG AST Findings Report',
       description: 'Detailed severity, impact, and remediation guidance',
-      icon: '/static/icons/doc.svg',
+      icon: '/icons/doc.svg',
     },
     {
       title: 'Proof-of-Concept Exploits',
       description: 'Test harness and exploit demonstrations',
-      icon: '/static/icons/code.svg',
+      icon: '/icons/code.svg',
     },
     {
       title: 'Risk Register',
       description: 'Prioritized remediation plan',
-      icon: '/static/icons/bar_chart.svg',
+      icon: '/icons/bar_chart.svg',
     },
     {
       title: 'Compliance Mapping',
       description: 'Audit-ready evidence pack',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
   ]
 
   const alignment = [
-    { name: 'OWASP LLM Top 10', icon: '/static/icons/shield_tick_blue.svg' },
-    { name: 'OWASP ML Top 10', icon: '/static/icons/shield_tick_blue.svg' },
-    { name: 'NIST AI RMF 1.0', icon: '/static/icons/shield_tick_blue.svg' },
-    { name: 'ISO/IEC 42001:2023', icon: '/static/icons/shield_tick_blue.svg' },
-    { name: 'ISO/IEC 23894:2023', icon: '/static/icons/shield_tick_blue.svg' },
+    { name: 'OWASP LLM Top 10', icon: '/icons/shield_tick_blue.svg' },
+    { name: 'OWASP ML Top 10', icon: '/icons/shield_tick_blue.svg' },
+    { name: 'NIST AI RMF 1.0', icon: '/icons/shield_tick_blue.svg' },
+    { name: 'ISO/IEC 42001:2023', icon: '/icons/shield_tick_blue.svg' },
+    { name: 'ISO/IEC 23894:2023', icon: '/icons/shield_tick_blue.svg' },
   ]
 
   const useCases = [
     {
       title: 'Knowledge Copilots',
       description: 'Enterprise RAG systems powering internal knowledge bases',
-      icon: '/static/icons/light_bulb_blue.svg',
+      icon: '/icons/light_bulb_blue.svg',
     },
     {
       title: 'Customer Support AI',
       description: 'RAG-powered chatbots and support systems',
-      icon: '/static/icons/terminal.svg',
+      icon: '/icons/terminal.svg',
     },
     {
       title: 'Document Intelligence',
       description: 'RAG systems analyzing and retrieving from document repositories',
-      icon: '/static/icons/doc.svg',
+      icon: '/icons/doc.svg',
     },
     {
       title: 'Research Assistants',
       description: 'Academic and research RAG applications',
-      icon: '/static/icons/light_bulb_blue.svg',
+      icon: '/icons/light_bulb_blue.svg',
     },
   ]
 
@@ -101,7 +101,7 @@ const RagAst = () => {
       <section
         className="min-h-[80vh] flex items-center px-6 md:px-12 lg:px-24 py-20 relative overflow-hidden"
         style={{
-          backgroundImage: 'url(/static/images/Aiast-header2.png)',
+          backgroundImage: 'url(/images/Aiast-header2.png)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
@@ -114,7 +114,7 @@ const RagAst = () => {
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="bg-blue/20 p-2 rounded-lg">
-              <img src="/static/images/rag-ast-icon.png" alt="RAG AST" className="w-10 h-10" />
+              <img src="/images/rag-ast-icon.png" alt="RAG AST" className="w-10 h-10" />
             </div>
             <p className="text-blue font-semibold text-lg">RAG AST — Retrieval-Augmented Generation Security Testing</p>
           </div>
@@ -141,8 +141,8 @@ const RagAst = () => {
       {/* What is RAG AST */}
       <section className="px-6 md:px-12 lg:px-24 py-20 bg-dark-blue relative overflow-hidden">
         <div className="absolute inset-0 opacity-5">
-          <img src="/static/icons/chain_blue.svg" alt="" className="absolute top-10 right-10 w-64 h-64" />
-          <img src="/static/icons/dots.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48" />
+          <img src="/icons/chain_blue.svg" alt="" className="absolute top-10 right-10 w-64 h-64" />
+          <img src="/icons/dots.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48" />
         </div>
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -156,7 +156,7 @@ const RagAst = () => {
               </p>
               <div className="bg-darker-blue border border-blue/30 rounded-lg p-6 relative overflow-hidden group">
                 <div className="absolute top-0 right-0 opacity-10 group-hover:opacity-20 transition-opacity">
-                  <img src="/static/icons/question_mark_blue.svg" alt="" className="w-32 h-32" />
+                  <img src="/icons/question_mark_blue.svg" alt="" className="w-32 h-32" />
                 </div>
                 <p className="text-white/90 text-lg relative z-10">
                   The question RAG AST answers: <span className="text-blue font-semibold text-xl">Can my RAG pipeline be tricked, poisoned, or exploited?</span>
@@ -166,7 +166,7 @@ const RagAst = () => {
             <div ref={ref2} className={`transition-all duration-1000 delay-300 ${isVisible2 ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-10'}`}>
               <div className="bg-darker-blue border border-white/20 rounded-lg p-8 relative overflow-hidden">
                 <div className="absolute top-0 right-0 opacity-10">
-                  <img src="/static/icons/security_icon.svg" alt="" className="w-40 h-40" />
+                  <img src="/icons/security_icon.svg" alt="" className="w-40 h-40" />
                 </div>
                 <h3 className="text-2xl font-bebas mb-6 text-blue">Key Focus Areas</h3>
                 <div className="space-y-4 relative z-10">

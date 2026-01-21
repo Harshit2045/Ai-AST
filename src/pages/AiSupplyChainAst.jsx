@@ -12,31 +12,31 @@ const AiSupplyChainAst = () => {
     {
       title: 'Models',
       description: 'Provenance, integrity, and tamper resistance',
-      icon: '/static/icons/tuner.svg',
+      icon: '/icons/tuner.svg',
       items: ['Model artifacts', 'Checkpoints', 'Weights', 'Architecture files'],
     },
     {
       title: 'Dependencies',
       description: 'Libraries, frameworks, plugins, agents, tools',
-      icon: '/static/icons/chain_blue.svg',
+      icon: '/icons/chain_blue.svg',
       items: ['ML frameworks', 'AI libraries', 'Third-party plugins', 'Agent tools'],
     },
     {
       title: 'Data',
       description: 'Training sets, retrieval corpora, ingestion pipelines',
-      icon: '/static/icons/doc.svg',
+      icon: '/icons/doc.svg',
       items: ['Training datasets', 'Vector databases', 'Document repositories', 'Data pipelines'],
     },
     {
       title: 'Artifacts',
       description: 'Prompts, policies, guardrails, configs',
-      icon: '/static/icons/code.svg',
+      icon: '/icons/code.svg',
       items: ['Prompt templates', 'Safety policies', 'Guardrail configs', 'System prompts'],
     },
     {
       title: 'Deployment Chain',
       description: 'CI/CD, registries, model hosting, keys',
-      icon: '/static/icons/refresh.svg',
+      icon: '/icons/refresh.svg',
       items: ['CI/CD pipelines', 'Model registries', 'Hosting platforms', 'API keys'],
     },
   ]
@@ -45,31 +45,31 @@ const AiSupplyChainAst = () => {
     {
       title: 'Compromised Model Artifacts',
       description: 'Backdoored checkpoints and malicious weights',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
       severity: 'Critical',
     },
     {
       title: 'Poisoned Datasets',
       description: 'Malicious documents and training data manipulation',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
       severity: 'Critical',
     },
     {
       title: 'Insecure Dependencies',
       description: 'Vulnerable third-party libraries and plugins',
-      icon: '/static/icons/lock_blue.svg',
+      icon: '/icons/lock_blue.svg',
       severity: 'High',
     },
     {
       title: 'Credential Leakage',
       description: 'Secrets exposed in pipelines and build systems',
-      icon: '/static/icons/key.svg',
+      icon: '/icons/key.svg',
       severity: 'Critical',
     },
     {
       title: 'Unverified Updates',
       description: 'Drift and unauthorized changes in production',
-      icon: '/static/icons/refresh.svg',
+      icon: '/icons/refresh.svg',
       severity: 'High',
     },
   ]
@@ -78,22 +78,22 @@ const AiSupplyChainAst = () => {
     {
       phase: '1. Inventory & Mapping',
       description: 'Catalog all models, data, dependencies, and artifacts',
-      icon: '/static/icons/doc.svg',
+      icon: '/icons/doc.svg',
     },
     {
       phase: '2. Integrity Verification',
       description: 'Validate provenance, checksums, and signatures',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
     {
       phase: '3. Dependency Analysis',
       description: 'Scan for vulnerabilities and insecure components',
-      icon: '/static/icons/security_icon.svg',
+      icon: '/icons/security_icon.svg',
     },
     {
       phase: '4. Pipeline Security',
       description: 'Review CI/CD, access controls, and secrets management',
-      icon: '/static/icons/chain_blue.svg',
+      icon: '/icons/chain_blue.svg',
     },
   ]
 
@@ -101,22 +101,22 @@ const AiSupplyChainAst = () => {
     {
       title: 'Prevent Backdoors',
       description: 'Detect compromised models before deployment',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
     {
       title: 'Ensure Integrity',
       description: 'Verify model provenance and authenticity',
-      icon: '/static/icons/check_icon.svg',
+      icon: '/icons/check_icon.svg',
     },
     {
       title: 'Reduce Risk',
       description: 'Identify vulnerable dependencies early',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
     },
     {
       title: 'Compliance Ready',
       description: 'Audit-ready evidence for regulations',
-      icon: '/static/icons/doc.svg',
+      icon: '/icons/doc.svg',
     },
   ]
 
@@ -125,14 +125,14 @@ const AiSupplyChainAst = () => {
       {/* Hero Section */}
       <section className="px-6 md:px-12 lg:px-24 py-20 bg-dark-blue relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
-          <img src="/static/icons/refresh.svg" alt="" className="absolute top-10 right-10 w-64 h-64 animate-pulse" />
-          <img src="/static/icons/check_icon.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48 animate-pulse delay-1000" />
+          <img src="/icons/refresh.svg" alt="" className="absolute top-10 right-10 w-64 h-64 animate-pulse" />
+          <img src="/icons/check_icon.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48 animate-pulse delay-1000" />
         </div>
         <div className="absolute inset-0 bg-gradient-to-br from-dark-blue via-dark-blue to-darker-blue"></div>
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="bg-blue/20 p-2 rounded-lg">
-              <img src="/static/icons/shield_tick_blue.svg" alt="AI Supply Chain AST" className="w-10 h-10" />
+              <img src="/icons/shield_tick_blue.svg" alt="AI Supply Chain AST" className="w-10 h-10" />
             </div>
             <p className="text-blue font-semibold text-lg">AI Supply Chain AST</p>
           </div>
@@ -149,7 +149,7 @@ const AiSupplyChainAst = () => {
               Request AI Supply Chain AST
             </Link>
             <a
-              href="/static/docs/AI-Supply-Chain-AST.pdf"
+              href="/docs/AI-Supply-Chain-AST.pdf"
               target="_blank"
               rel="noreferrer"
               className="cyber-button text-lg px-8 py-4 inline-flex items-center justify-center bg-darker-blue/50 hover:bg-darker-blue"
@@ -168,8 +168,8 @@ const AiSupplyChainAst = () => {
       {/* What We Cover */}
       <section className="px-6 md:px-12 lg:px-24 py-20 bg-darker-blue relative overflow-hidden">
         <div className="absolute inset-0 opacity-5">
-          <img src="/static/icons/refresh.svg" alt="" className="absolute top-10 right-10 w-64 h-64" />
-          <img src="/static/icons/check_icon.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48" />
+          <img src="/icons/refresh.svg" alt="" className="absolute top-10 right-10 w-64 h-64" />
+          <img src="/icons/check_icon.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48" />
         </div>
         <div className="max-w-7xl mx-auto relative z-10">
           <h2 className="text-4xl md:text-5xl font-bebas text-center mb-4">

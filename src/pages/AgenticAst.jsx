@@ -12,31 +12,31 @@ const AgenticAst = () => {
     {
       title: 'Prompt-to-Action Manipulation',
       description: 'Alters execution behavior through malicious prompts',
-      icon: '/static/icons/code.svg',
+      icon: '/icons/code.svg',
       severity: 'High',
     },
     {
       title: 'Tool Abuse',
       description: 'Malicious inputs or tool responses exploit vulnerabilities',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
       severity: 'Critical',
     },
     {
       title: 'Privilege Escalation',
       description: 'Unauthorized access across integrated systems',
-      icon: '/static/icons/lock_blue.svg',
+      icon: '/icons/lock_blue.svg',
       severity: 'Critical',
     },
     {
       title: 'Unauthorized Actions',
       description: 'Actions triggered without proper approval',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
       severity: 'High',
     },
     {
       title: 'Infinite Execution Loops',
       description: 'Operational or financial damage from runaway processes',
-      icon: '/static/icons/refresh.svg',
+      icon: '/icons/refresh.svg',
       severity: 'High',
     },
   ]
@@ -45,27 +45,27 @@ const AgenticAst = () => {
     {
       title: 'SOC Auto-Remediation Agents',
       description: 'Security operations automation',
-      icon: '/static/icons/security_icon.svg',
+      icon: '/icons/security_icon.svg',
     },
     {
       title: 'DevOps Automation',
       description: 'Infrastructure and deployment bots',
-      icon: '/static/icons/terminal.svg',
+      icon: '/icons/terminal.svg',
     },
     {
       title: 'AI Copilots',
       description: 'Workflow-triggering assistants',
-      icon: '/static/icons/light_bulb_blue.svg',
+      icon: '/icons/light_bulb_blue.svg',
     },
     {
       title: 'FinOps Agents',
       description: 'Cloud spend optimization systems',
-      icon: '/static/icons/bar_chart.svg',
+      icon: '/icons/bar_chart.svg',
     },
     {
       title: 'ITSM Automation',
       description: 'Ticketing and service management',
-      icon: '/static/icons/doc.svg',
+      icon: '/icons/doc.svg',
     },
   ]
 
@@ -73,22 +73,22 @@ const AgenticAst = () => {
     {
       title: 'Tool API Permissions & Scopes',
       description: 'Verify proper access controls and scope limitations',
-      icon: '/static/icons/lock_blue.svg',
+      icon: '/icons/lock_blue.svg',
     },
     {
       title: 'Approval Workflows',
       description: 'Test human-in-the-loop controls and escalation',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
     {
       title: 'Rate Limits & Safeguards',
       description: 'Prevent abuse and cost exhaustion',
-      icon: '/static/icons/stopwatch.svg',
+      icon: '/icons/stopwatch.svg',
     },
     {
       title: 'Logging & Rollback',
       description: 'Audit trails and recovery mechanisms',
-      icon: '/static/icons/doc.svg',
+      icon: '/icons/doc.svg',
     },
   ]
 
@@ -120,14 +120,14 @@ const AgenticAst = () => {
       {/* Hero Section */}
       <section className="px-6 md:px-12 lg:px-24 py-20 bg-dark-blue relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
-          <img src="/static/icons/terminal.svg" alt="" className="absolute top-10 right-10 w-64 h-64 animate-pulse" />
-          <img src="/static/icons/key.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48 animate-pulse delay-1000" />
+          <img src="/icons/terminal.svg" alt="" className="absolute top-10 right-10 w-64 h-64 animate-pulse" />
+          <img src="/icons/key.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48 animate-pulse delay-1000" />
         </div>
         <div className="absolute inset-0 bg-gradient-to-br from-dark-blue via-dark-blue to-darker-blue"></div>
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="bg-blue/20 p-2 rounded-lg">
-              <img src="/static/icons/terminal.svg" alt="Agent AST" className="w-10 h-10" />
+              <img src="/icons/terminal.svg" alt="Agent AST" className="w-10 h-10" />
             </div>
             <p className="text-blue font-semibold text-lg">Agent AST — Autonomous & Agentic AI Security Testing</p>
           </div>
@@ -154,8 +154,8 @@ const AgenticAst = () => {
       {/* What is Agent AST */}
       <section className="px-6 md:px-12 lg:px-24 py-20 bg-darker-blue relative overflow-hidden">
         <div className="absolute inset-0 opacity-5">
-          <img src="/static/icons/code.svg" alt="" className="absolute top-10 right-10 w-64 h-64" />
-          <img src="/static/icons/key.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48" />
+          <img src="/icons/code.svg" alt="" className="absolute top-10 right-10 w-64 h-64" />
+          <img src="/icons/key.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48" />
         </div>
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="grid md:grid-cols-2 gap-12 items-start">
@@ -170,7 +170,7 @@ const AgenticAst = () => {
               </p>
               <div className="bg-dark-blue/50 border border-blue/30 rounded-lg p-6 relative overflow-hidden group">
                 <div className="absolute top-0 right-0 opacity-10 group-hover:opacity-20 transition-opacity">
-                  <img src="/static/icons/terminal.svg" alt="" className="w-32 h-32" />
+                  <img src="/icons/terminal.svg" alt="" className="w-32 h-32" />
                 </div>
                 <p className="text-white/90 text-lg relative z-10">
                   If your AI can <span className="text-blue font-semibold text-xl">do something</span>, not just say something — Agent AST applies.

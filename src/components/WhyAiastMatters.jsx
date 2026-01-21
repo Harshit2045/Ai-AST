@@ -9,32 +9,32 @@ const WhyAiastMatters = () => {
     {
       title: 'Prompt Injection',
       description: 'Attackers inject malicious instructions to bypass logic and policies.',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
     },
     {
       title: 'Data Poisoning',
       description: 'Corrupt documents pollute retrieval results and model responses.',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
     },
     {
       title: 'Hallucinations',
       description: 'Fabricated information misleads users and business processes.',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
     },
     {
       title: 'Sensitive Data Leakage',
       description: 'Hidden PII or training data exposed through outputs.',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
     },
     {
       title: 'Agent Abuse',
       description: 'Autonomous AI tools perform unauthorized actions.',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
     },
     {
       title: 'Supply Chain Risks',
       description: 'Insecure libraries and models create unvetted dependencies.',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
     },
   ]
 

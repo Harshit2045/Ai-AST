@@ -49,7 +49,7 @@ const Navbar = () => {
           <Link to="/" className="flex items-center space-x-3 group cursor-pointer">
             <div className="bg-blue/20 p-2 rounded-lg group-hover:bg-blue/30 transition-all duration-300 group-hover:scale-110 group-hover:rotate-6">
               <img
-                src="/static/icons/security_icon.svg"
+                src="/icons/security_icon.svg"
                 alt="Entersoft"
                 className="h-8 w-8 group-hover:rotate-12 transition-transform duration-300"
               />

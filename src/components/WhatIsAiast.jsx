@@ -9,69 +9,69 @@ const WhatIsAiast = () => {
   const astTypes = [
     {
       name: 'RAG AST',
-      icon: '/static/images/rag-ast-icon.png',
+      icon: '/images/rag-ast-icon.png',
       description: 'RAG AST secures AI systems built on retrieval augmented generation pipelines protecting against data leakage, prompt injection, and manipulation attacks.',
       feature: 'Data Leakage Protection',
-      bgPattern1: '/static/icons/chain_blue.svg',
-      bgPattern2: '/static/icons/dots.svg',
+      bgPattern1: '/icons/chain_blue.svg',
+      bgPattern2: '/icons/dots.svg',
       gradient: 'from-blue/30 via-blue/10 to-transparent',
       to: '/rag-ast',
-      pdf: '/static/docs/RAG-AST.pdf',
+      pdf: '/docs/RAG-AST.pdf',
     },
     {
       name: 'LLM AST',
-      icon: '/static/images/llm-ast-icon.png',
+      icon: '/images/llm-ast-icon.png',
       description: 'LLM AST secures applications powered by large language models protecting against prompt injection, data leakage, and model manipulation and attacks.',
       feature: 'Model Security',
-      bgPattern1: '/static/icons/flower.svg',
-      bgPattern2: '/static/icons/target.svg',
+      bgPattern1: '/icons/flower.svg',
+      bgPattern2: '/icons/target.svg',
       gradient: 'from-accent-blue/30 via-accent-blue/10 to-transparent',
       to: '/llm-ast',
-      pdf: '/static/docs/LLM-AST.pdf',
+      pdf: '/docs/LLM-AST.pdf',
     },
     {
       name: 'Agentic AST',
-      icon: '/static/icons/terminal.svg',
+      icon: '/icons/terminal.svg',
       description: 'Agentic AST secures autonomous AI agents and multi-agent systems protecting against unauthorized actions, agent manipulation, and orchestration attacks.',
       feature: 'Agent Orchestration Security',
-      bgPattern1: '/static/icons/code.svg',
-      bgPattern2: '/static/icons/key.svg',
+      bgPattern1: '/icons/code.svg',
+      bgPattern2: '/icons/key.svg',
       gradient: 'from-green-500/30 via-green-500/10 to-transparent',
       to: '/agentic-ast',
-      pdf: '/static/docs/Agentic-AST.pdf',
+      pdf: '/docs/Agentic-AST.pdf',
     },
     {
       name: 'AI API AST',
-      icon: '/static/icons/lock_blue.svg',
+      icon: '/icons/lock_blue.svg',
       description: 'AI API AST secures AI-powered APIs and endpoints protecting against API abuse, rate limiting bypasses, and AI-specific API vulnerabilities.',
       feature: 'API Endpoint Security',
-      bgPattern1: '/static/icons/chain_blue.svg',
-      bgPattern2: '/static/icons/security_icon.svg',
+      bgPattern1: '/icons/chain_blue.svg',
+      bgPattern2: '/icons/security_icon.svg',
       gradient: 'from-purple-500/30 via-purple-500/10 to-transparent',
       to: '/ai-api-ast',
-      pdf: '/static/docs/AI-API-AST.pdf',
+      pdf: '/docs/AI-API-AST.pdf',
     },
     {
       name: 'AI Supply Chain AST',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
       description: 'AI Supply Chain AST secures the AI development pipeline protecting against compromised models, insecure dependencies, and supply chain attacks.',
       feature: 'Supply Chain Integrity',
-      bgPattern1: '/static/icons/refresh.svg',
-      bgPattern2: '/static/icons/check_icon.svg',
+      bgPattern1: '/icons/refresh.svg',
+      bgPattern2: '/icons/check_icon.svg',
       gradient: 'from-orange-500/30 via-orange-500/10 to-transparent',
       to: '/ai-supply-chain-ast',
-      pdf: '/static/docs/AI-Supply-Chain-AST.pdf',
+      pdf: '/docs/AI-Supply-Chain-AST.pdf',
     },
     {
       name: 'ML AST',
-      icon: '/static/icons/light_bulb_blue.svg',
+      icon: '/icons/light_bulb_blue.svg',
       description: 'ML AST secures machine learning models and training pipelines protecting against model poisoning, adversarial examples, and training data manipulation.',
       feature: 'ML Model Security',
-      bgPattern1: '/static/icons/tuner.svg',
-      bgPattern2: '/static/icons/target.svg',
+      bgPattern1: '/icons/tuner.svg',
+      bgPattern2: '/icons/target.svg',
       gradient: 'from-pink-500/30 via-pink-500/10 to-transparent',
       to: '/ml-ast',
-      pdf: '/static/docs/ML-AST.pdf',
+      pdf: '/docs/ML-AST.pdf',
     },
   ]
 
@@ -112,7 +112,7 @@ const WhatIsAiast = () => {
               muted
               playsInline
             >
-              <source src="/static/images/Hero-Page-new.mp4" type="video/mp4" />
+              <source src="/images/Hero-Page-new.mp4" type="video/mp4" />
             </video>
           </div>
         </div>
@@ -183,7 +183,7 @@ const WhatIsAiast = () => {
                   hoveredCard === index ? 'translate-x-2' : ''
                 }`}>
                   <img 
-                    src="/static/icons/shield_tick_blue.svg" 
+                    src="/icons/shield_tick_blue.svg" 
                     alt="" 
                     className={`w-4 h-4 transition-all duration-300 ${
                       hoveredCard === index ? 'scale-125' : ''

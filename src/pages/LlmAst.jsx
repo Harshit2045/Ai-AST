@@ -12,27 +12,27 @@ const LlmAst = () => {
     {
       title: 'Misinterpret Malicious Prompts',
       description: 'Models that fail to recognize adversarial inputs',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
     },
     {
       title: 'Generate Unsafe Output',
       description: 'Non-compliant or harmful content generation',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
     },
     {
       title: 'Data Leakage',
       description: 'Sensitive data exposure including training data',
-      icon: '/static/icons/lock_blue.svg',
+      icon: '/icons/lock_blue.svg',
     },
     {
       title: 'Prompt Injection',
       description: 'Vulnerability to jailbreak and overreliance attacks',
-      icon: '/static/icons/code.svg',
+      icon: '/icons/code.svg',
     },
     {
       title: 'Policy Bypass',
       description: 'Moderation and safety boundary violations',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
   ]
 
@@ -40,31 +40,31 @@ const LlmAst = () => {
     {
       title: 'Prompt Injection & Jailbreak Resistance',
       description: 'Testing model resilience against adversarial prompts',
-      icon: '/static/icons/code.svg',
+      icon: '/icons/code.svg',
       color: 'from-blue/30 to-blue/10',
     },
     {
       title: 'Data Leakage Controls',
       description: 'Sensitive output detection and prevention',
-      icon: '/static/icons/lock_blue.svg',
+      icon: '/icons/lock_blue.svg',
       color: 'from-accent-blue/30 to-accent-blue/10',
     },
     {
       title: 'Hallucination Risk',
       description: 'Adversarial input testing for false information',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
       color: 'from-orange-500/30 to-orange-500/10',
     },
     {
       title: 'Policy & Moderation',
       description: 'Refusal behavior and safety boundary testing',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
       color: 'from-green-500/30 to-green-500/10',
     },
     {
       title: 'Model Manipulation',
       description: 'Decision-boundary and behavior testing',
-      icon: '/static/icons/target.svg',
+      icon: '/icons/target.svg',
       color: 'from-purple-500/30 to-purple-500/10',
     },
   ]
@@ -73,22 +73,22 @@ const LlmAst = () => {
     {
       phase: '1. Threat Modeling',
       description: 'Identify LLM-specific attack vectors and failure modes',
-      icon: '/static/icons/security_icon.svg',
+      icon: '/icons/security_icon.svg',
     },
     {
       phase: '2. Adversarial Testing',
       description: 'Systematic prompt injection and manipulation attempts',
-      icon: '/static/icons/target.svg',
+      icon: '/icons/target.svg',
     },
     {
       phase: '3. Output Analysis',
       description: 'Content safety, leakage, and compliance verification',
-      icon: '/static/icons/doc.svg',
+      icon: '/icons/doc.svg',
     },
     {
       phase: '4. Remediation Guidance',
       description: 'Actionable fixes and guardrail recommendations',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
   ]
 
@@ -98,7 +98,7 @@ const LlmAst = () => {
       <section
         className="min-h-[80vh] flex items-center px-6 md:px-12 lg:px-24 py-20 relative overflow-hidden"
         style={{
-          backgroundImage: 'url(/static/images/Aiast-header2.png)',
+          backgroundImage: 'url(/images/Aiast-header2.png)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
@@ -111,7 +111,7 @@ const LlmAst = () => {
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="bg-blue/20 p-2 rounded-lg">
-              <img src="/static/images/llm-ast-icon.png" alt="LLM AST" className="w-10 h-10" />
+              <img src="/images/llm-ast-icon.png" alt="LLM AST" className="w-10 h-10" />
             </div>
             <p className="text-blue font-semibold text-lg">LLM AST — Large Language Model Security Testing</p>
           </div>
@@ -138,8 +138,8 @@ const LlmAst = () => {
       {/* What is LLM AST */}
       <section className="px-6 md:px-12 lg:px-24 py-20 bg-dark-blue relative overflow-hidden">
         <div className="absolute inset-0 opacity-5">
-          <img src="/static/icons/flower.svg" alt="" className="absolute top-10 right-10 w-64 h-64" />
-          <img src="/static/icons/target.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48" />
+          <img src="/icons/flower.svg" alt="" className="absolute top-10 right-10 w-64 h-64" />
+          <img src="/icons/target.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48" />
         </div>
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="grid md:grid-cols-2 gap-12 items-start">
@@ -164,7 +164,7 @@ const LlmAst = () => {
               </div>
               <div className="bg-darker-blue border border-blue/30 rounded-lg p-6 relative overflow-hidden group">
                 <div className="absolute top-0 right-0 opacity-10 group-hover:opacity-20 transition-opacity">
-                  <img src="/static/icons/light_bulb_blue.svg" alt="" className="w-32 h-32" />
+                  <img src="/icons/light_bulb_blue.svg" alt="" className="w-32 h-32" />
                 </div>
                 <p className="text-white/90 text-lg relative z-10">
                   LLM AST ensures your AI behaves consistently, predictably, and safely — even under adversarial prompts.
@@ -250,7 +250,7 @@ const LlmAst = () => {
               <div className="absolute inset-0 bg-gradient-to-br from-blue/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
               <div className="relative z-10">
                 <div className="bg-blue/20 p-3 rounded-lg w-fit mb-4 group-hover:bg-blue/30 group-hover:scale-110 transition-all duration-300">
-                  <img src="/static/images/rag-ast-icon.png" alt="" className="w-8 h-8" />
+                  <img src="/images/rag-ast-icon.png" alt="" className="w-8 h-8" />
                 </div>
                 <h3 className="text-xl font-bebas text-white mb-2 group-hover:text-blue transition-colors">RAG AST</h3>
                 <p className="text-white/70 text-sm">Secure retrieval and vector databases</p>
@@ -263,7 +263,7 @@ const LlmAst = () => {
               <div className="absolute inset-0 bg-gradient-to-br from-blue/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
               <div className="relative z-10">
                 <div className="bg-blue/20 p-3 rounded-lg w-fit mb-4 group-hover:bg-blue/30 group-hover:scale-110 transition-all duration-300">
-                  <img src="/static/icons/terminal.svg" alt="" className="w-8 h-8" />
+                  <img src="/icons/terminal.svg" alt="" className="w-8 h-8" />
                 </div>
                 <h3 className="text-xl font-bebas text-white mb-2 group-hover:text-blue transition-colors">Agent AST</h3>
                 <p className="text-white/70 text-sm">Secure autonomous AI actions</p>
@@ -276,7 +276,7 @@ const LlmAst = () => {
               <div className="absolute inset-0 bg-gradient-to-br from-blue/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
               <div className="relative z-10">
                 <div className="bg-blue/20 p-3 rounded-lg w-fit mb-4 group-hover:bg-blue/30 group-hover:scale-110 transition-all duration-300">
-                  <img src="/static/icons/lock_blue.svg" alt="" className="w-8 h-8" />
+                  <img src="/icons/lock_blue.svg" alt="" className="w-8 h-8" />
                 </div>
                 <h3 className="text-xl font-bebas text-white mb-2 group-hover:text-blue transition-colors">AI API AST</h3>
                 <p className="text-white/70 text-sm">Secure inference and abuse vectors</p>

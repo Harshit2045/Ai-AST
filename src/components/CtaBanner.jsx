@@ -5,10 +5,10 @@ const CtaBanner = () => {
     <section className="py-20 px-6 md:px-12 lg:px-24 relative overflow-hidden">
       {/* Background Decorative Elements */}
       <div className="absolute top-0 left-0 opacity-10">
-        <img src="/static/icons/chain_blue.svg" alt="" className="w-64 h-64" />
+        <img src="/icons/chain_blue.svg" alt="" className="w-64 h-64" />
       </div>
       <div className="absolute bottom-0 right-0 opacity-10">
-        <img src="/static/icons/flower.svg" alt="" className="w-64 h-64" />
+        <img src="/icons/flower.svg" alt="" className="w-64 h-64" />
       </div>
       
       <div className="max-w-5xl mx-auto relative z-10">
@@ -16,13 +16,13 @@ const CtaBanner = () => {
           {/* Animated Background Pattern */}
           <div className="absolute inset-0 opacity-5">
             <div className="absolute top-10 left-10">
-              <img src="/static/icons/shield_tick_blue.svg" alt="" className="w-20 h-20 animate-pulse" />
+              <img src="/icons/shield_tick_blue.svg" alt="" className="w-20 h-20 animate-pulse" />
             </div>
             <div className="absolute bottom-10 right-10">
-              <img src="/static/icons/lock_blue.svg" alt="" className="w-20 h-20 animate-pulse delay-300" />
+              <img src="/icons/lock_blue.svg" alt="" className="w-20 h-20 animate-pulse delay-300" />
             </div>
             <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
-              <img src="/static/icons/security_icon.svg" alt="" className="w-32 h-32" />
+              <img src="/icons/security_icon.svg" alt="" className="w-32 h-32" />
             </div>
           </div>
           
@@ -41,14 +41,14 @@ const CtaBanner = () => {
             </div>
             
             <div className="flex items-center justify-center mb-6 space-x-4">
-              <img src="/static/icons/check_icon.svg" alt="" className="w-6 h-6" />
+              <img src="/icons/check_icon.svg" alt="" className="w-6 h-6" />
               <p className="text-white/90 text-lg">
                 Your AI is your competitive advantage.
               </p>
             </div>
             
             <div className="flex items-center justify-center mb-6 space-x-4">
-              <img src="/static/icons/shield_tick_blue.svg" alt="" className="w-6 h-6" />
+              <img src="/icons/shield_tick_blue.svg" alt="" className="w-6 h-6" />
               <p className="text-white/90 text-lg">
                 Make sure it's also your most secure asset.
               </p>
@@ -71,15 +71,15 @@ const CtaBanner = () => {
             {/* Trust Indicators */}
             <div className="flex flex-wrap justify-center gap-4 mt-8 pt-8 border-t border-white/10">
               <div className="flex items-center space-x-2">
-                <img src="/static/icons/star_blue.svg" alt="" className="w-5 h-5" />
+                <img src="/icons/star_blue.svg" alt="" className="w-5 h-5" />
                 <span className="text-white/70 text-sm">13+ Years Experience</span>
               </div>
               <div className="flex items-center space-x-2">
-                <img src="/static/icons/check_icon.svg" alt="" className="w-5 h-5" />
+                <img src="/icons/check_icon.svg" alt="" className="w-5 h-5" />
                 <span className="text-white/70 text-sm">OWASP Certified</span>
               </div>
               <div className="flex items-center space-x-2">
-                <img src="/static/icons/shield_tick_blue.svg" alt="" className="w-5 h-5" />
+                <img src="/icons/shield_tick_blue.svg" alt="" className="w-5 h-5" />
                 <span className="text-white/70 text-sm">Enterprise Ready</span>
               </div>
             </div>

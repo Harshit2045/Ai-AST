@@ -12,22 +12,22 @@ const AiGovernanceAudit = () => {
     {
       title: 'AI Risk Identification',
       description: 'Comprehensive risk mapping and controls assessment',
-      icon: '/static/icons/security_icon.svg',
+      icon: '/icons/security_icon.svg',
     },
     {
       title: 'Policy & Guardrail Review',
       description: 'Safety, privacy, and approval policy evaluation',
-      icon: '/static/icons/doc.svg',
+      icon: '/icons/doc.svg',
     },
     {
       title: 'Evidence Generation',
       description: 'Audit-ready documentation for compliance teams',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
     {
       title: 'Governance Gaps',
       description: 'Remediation roadmap and gap analysis',
-      icon: '/static/icons/bar_chart.svg',
+      icon: '/icons/bar_chart.svg',
     },
   ]
 
@@ -35,27 +35,27 @@ const AiGovernanceAudit = () => {
     {
       name: 'OWASP LLM Top 10',
       description: 'Top 10 risks for LLM applications',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
     {
       name: 'OWASP ML Top 10',
       description: 'Top 10 risks for ML systems',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
     {
       name: 'NIST AI RMF 1.0',
       description: 'AI Risk Management Framework',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
     {
       name: 'ISO/IEC 42001',
       description: 'AI Management System standard',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
     {
       name: 'ISO/IEC 23894',
       description: 'AI risk management guidance',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
   ]
 
@@ -63,22 +63,22 @@ const AiGovernanceAudit = () => {
     {
       phase: '1. Risk Assessment',
       description: 'Identify AI-specific risks and vulnerabilities',
-      icon: '/static/icons/security_icon.svg',
+      icon: '/icons/security_icon.svg',
     },
     {
       phase: '2. Controls Mapping',
       description: 'Map existing controls to framework requirements',
-      icon: '/static/icons/bar_chart.svg',
+      icon: '/icons/bar_chart.svg',
     },
     {
       phase: '3. Gap Analysis',
       description: 'Identify gaps and compliance deficiencies',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
     },
     {
       phase: '4. Evidence Pack',
       description: 'Generate audit-ready documentation',
-      icon: '/static/icons/doc.svg',
+      icon: '/icons/doc.svg',
     },
   ]
 
@@ -86,22 +86,22 @@ const AiGovernanceAudit = () => {
     {
       title: 'Risk Register',
       description: 'Prioritized AI risk inventory',
-      icon: '/static/icons/bar_chart.svg',
+      icon: '/icons/bar_chart.svg',
     },
     {
       title: 'Controls Matrix',
       description: 'Framework alignment mapping',
-      icon: '/static/icons/check_icon.svg',
+      icon: '/icons/check_icon.svg',
     },
     {
       title: 'Gap Analysis Report',
       description: 'Detailed remediation recommendations',
-      icon: '/static/icons/doc.svg',
+      icon: '/icons/doc.svg',
     },
     {
       title: 'Evidence Pack',
       description: 'Audit-ready compliance documentation',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
   ]
 
@@ -110,13 +110,13 @@ const AiGovernanceAudit = () => {
       {/* Hero Section */}
       <section className="px-6 md:px-12 lg:px-24 py-20 bg-dark-blue relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
-          <img src="/static/icons/doc.svg" alt="" className="absolute top-10 right-10 w-64 h-64 animate-pulse" />
+          <img src="/icons/doc.svg" alt="" className="absolute top-10 right-10 w-64 h-64 animate-pulse" />
         </div>
         <div className="absolute inset-0 bg-gradient-to-br from-dark-blue via-dark-blue to-darker-blue"></div>
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="bg-blue/20 p-2 rounded-lg">
-              <img src="/static/icons/doc.svg" alt="AI Governance Audit" className="w-10 h-10" />
+              <img src="/icons/doc.svg" alt="AI Governance Audit" className="w-10 h-10" />
             </div>
             <p className="text-blue font-semibold text-lg">AI Governance Audit</p>
           </div>
@@ -133,7 +133,7 @@ const AiGovernanceAudit = () => {
               Request Governance Audit
             </Link>
             <a
-              href="/static/docs/Brochure.pdf"
+              href="/docs/Brochure.pdf"
               target="_blank"
               rel="noreferrer"
               className="cyber-button text-lg px-8 py-4 inline-flex items-center justify-center bg-darker-blue/50 hover:bg-darker-blue"
@@ -152,7 +152,7 @@ const AiGovernanceAudit = () => {
       {/* What We Cover */}
       <section className="px-6 md:px-12 lg:px-24 py-20 bg-darker-blue relative overflow-hidden">
         <div className="absolute inset-0 opacity-5">
-          <img src="/static/icons/doc.svg" alt="" className="absolute top-10 right-10 w-64 h-64" />
+          <img src="/icons/doc.svg" alt="" className="absolute top-10 right-10 w-64 h-64" />
         </div>
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="grid md:grid-cols-2 gap-12 items-start">

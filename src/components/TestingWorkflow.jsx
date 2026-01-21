@@ -10,37 +10,37 @@ const TestingWorkflow = () => {
       number: '01',
       title: 'Architecture Review & Threat Modeling',
       description: 'Map AI data flows, trust boundaries, and third-party dependencies.',
-      icon: '/static/icons/target.svg',
+      icon: '/icons/target.svg',
     },
     {
       number: '02',
       title: 'Attack Surface Discovery',
       description: 'Identify RAG, LLM, and agent interfaces exposed to users or APIs.',
-      icon: '/static/icons/security_icon.svg',
+      icon: '/icons/security_icon.svg',
     },
     {
       number: '03',
       title: 'Adversarial Testing',
       description: 'Simulate prompt injections, data poisoning, and model abuse.',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
     },
     {
       number: '04',
       title: 'Vulnerability Validation',
       description: 'Execute controlled attacks and analyze LLM behavior changes.',
-      icon: '/static/icons/check_icon.svg',
+      icon: '/icons/check_icon.svg',
     },
     {
       number: '05',
       title: 'Remediation & Retesting',
       description: 'Recommend fix steps and validate improvements.',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
     {
       number: '06',
       title: 'Governance Mapping',
       description: 'Generate evidence aligned with OWASP & ISO standards.',
-      icon: '/static/icons/check_icon.svg',
+      icon: '/icons/check_icon.svg',
     },
   ]
 
@@ -113,7 +113,7 @@ const TestingWorkflow = () => {
                     <div className={`absolute top-12 left-1/2 transform -translate-x-1/2 transition-all duration-500 ${
                       activeStep === index ? 'opacity-100 scale-125' : 'opacity-50'
                     }`}>
-                      <img src="/static/icons/header_right_arrow.svg" alt="" className="w-4 h-4 rotate-90" />
+                      <img src="/icons/header_right_arrow.svg" alt="" className="w-4 h-4 rotate-90" />
                     </div>
                   )}
                 </div>

@@ -12,31 +12,31 @@ const AiApiAst = () => {
     {
       title: 'Inference Abuse & Model Probing',
       description: 'Systematic attempts to extract model behavior and parameters',
-      icon: '/static/icons/target.svg',
+      icon: '/icons/target.svg',
       severity: 'High',
     },
     {
       title: 'Rate-Limit Bypass',
       description: 'Cost-exhaustion attacks and resource abuse',
-      icon: '/static/icons/stopwatch.svg',
+      icon: '/icons/stopwatch.svg',
       severity: 'High',
     },
     {
       title: 'Auth & Scope Misconfigurations',
       description: 'Access control gaps on AI endpoints',
-      icon: '/static/icons/lock_blue.svg',
+      icon: '/icons/lock_blue.svg',
       severity: 'Critical',
     },
     {
       title: 'Prompt Injection via API',
       description: 'Malicious inputs and tool responses',
-      icon: '/static/icons/code.svg',
+      icon: '/icons/code.svg',
       severity: 'High',
     },
     {
       title: 'Data Leakage',
       description: 'Sensitive data in responses, logs, or traces',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
       severity: 'Critical',
     },
   ]
@@ -45,22 +45,22 @@ const AiApiAst = () => {
     {
       title: 'API Endpoint Security',
       description: 'Authentication, authorization, and input validation',
-      icon: '/static/icons/lock_blue.svg',
+      icon: '/icons/lock_blue.svg',
     },
     {
       title: 'Rate Limiting',
       description: 'Cost controls and abuse prevention',
-      icon: '/static/icons/stopwatch.svg',
+      icon: '/icons/stopwatch.svg',
     },
     {
       title: 'Output Filtering',
       description: 'Content safety and data leakage prevention',
-      icon: '/static/icons/shield_tick_blue.svg',
+      icon: '/icons/shield_tick_blue.svg',
     },
     {
       title: 'Logging & Monitoring',
       description: 'Audit trails and anomaly detection',
-      icon: '/static/icons/doc.svg',
+      icon: '/icons/doc.svg',
     },
   ]
 
@@ -68,17 +68,17 @@ const AiApiAst = () => {
     {
       scenario: 'Knowledge Copilot',
       modules: ['RAG AST', 'LLM AST', 'AI API AST'],
-      icon: '/static/icons/light_bulb_blue.svg',
+      icon: '/icons/light_bulb_blue.svg',
     },
     {
       scenario: 'ML-Only System',
       modules: ['ML AST', 'AI API AST'],
-      icon: '/static/icons/tuner.svg',
+      icon: '/icons/tuner.svg',
     },
     {
       scenario: 'Public AI SaaS API',
       modules: ['Web/API Pentest', 'AI API AST'],
-      icon: '/static/icons/lock_blue.svg',
+      icon: '/icons/lock_blue.svg',
     },
   ]
 
@@ -86,22 +86,22 @@ const AiApiAst = () => {
     {
       vector: 'Model Probing',
       description: 'Extract model capabilities and decision boundaries',
-      icon: '/static/icons/target.svg',
+      icon: '/icons/target.svg',
     },
     {
       vector: 'Output Manipulation',
       description: 'Force unsafe or non-compliant responses',
-      icon: '/static/icons/code.svg',
+      icon: '/icons/code.svg',
     },
     {
       vector: 'Cost Amplification',
       description: 'Exhaust resources through abuse',
-      icon: '/static/icons/warning_icon.svg',
+      icon: '/icons/warning_icon.svg',
     },
     {
       vector: 'Behavior Manipulation',
       description: 'Alter AI behavior through API inputs',
-      icon: '/static/icons/security_icon.svg',
+      icon: '/icons/security_icon.svg',
     },
   ]
 
@@ -110,14 +110,14 @@ const AiApiAst = () => {
       {/* Hero Section */}
       <section className="px-6 md:px-12 lg:px-24 py-20 bg-dark-blue relative overflow-hidden">
         <div className="absolute inset-0 opacity-10">
-          <img src="/static/icons/lock_blue.svg" alt="" className="absolute top-10 right-10 w-64 h-64 animate-pulse" />
-          <img src="/static/icons/chain_blue.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48 animate-pulse delay-1000" />
+          <img src="/icons/lock_blue.svg" alt="" className="absolute top-10 right-10 w-64 h-64 animate-pulse" />
+          <img src="/icons/chain_blue.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48 animate-pulse delay-1000" />
         </div>
         <div className="absolute inset-0 bg-gradient-to-br from-dark-blue via-dark-blue to-darker-blue"></div>
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="flex items-center gap-3 mb-6">
             <div className="bg-blue/20 p-2 rounded-lg">
-              <img src="/static/icons/lock_blue.svg" alt="AI API AST" className="w-10 h-10" />
+              <img src="/icons/lock_blue.svg" alt="AI API AST" className="w-10 h-10" />
             </div>
             <p className="text-blue font-semibold text-lg">AI API AST — AI API Attack Surface Testing</p>
           </div>
@@ -134,7 +134,7 @@ const AiApiAst = () => {
               Request AI API AST
             </Link>
             <a
-              href="/static/docs/AI-API-AST.pdf"
+              href="/docs/AI-API-AST.pdf"
               target="_blank"
               rel="noreferrer"
               className="cyber-button text-lg px-8 py-4 inline-flex items-center justify-center bg-darker-blue/50 hover:bg-darker-blue"
@@ -153,8 +153,8 @@ const AiApiAst = () => {
       {/* What We Test */}
       <section className="px-6 md:px-12 lg:px-24 py-20 bg-darker-blue relative overflow-hidden">
         <div className="absolute inset-0 opacity-5">
-          <img src="/static/icons/chain_blue.svg" alt="" className="absolute top-10 right-10 w-64 h-64" />
-          <img src="/static/icons/security_icon.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48" />
+          <img src="/icons/chain_blue.svg" alt="" className="absolute top-10 right-10 w-64 h-64" />
+          <img src="/icons/security_icon.svg" alt="" className="absolute bottom-10 left-10 w-48 h-48" />
         </div>
         <div className="max-w-7xl mx-auto relative z-10">
           <div className="grid md:grid-cols-2 gap-12 items-start">
@@ -168,7 +168,7 @@ const AiApiAst = () => {
               </p>
               <div className="bg-dark-blue/50 border border-blue/30 rounded-lg p-6 relative overflow-hidden group">
                 <div className="absolute top-0 right-0 opacity-10 group-hover:opacity-20 transition-opacity">
-                  <img src="/static/icons/lock_blue.svg" alt="" className="w-32 h-32" />
+                  <img src="/icons/lock_blue.svg" alt="" className="w-32 h-32" />
                 </div>
                 <p className="text-white/90 text-lg relative z-10">
                   AI API AST ensures your AI endpoints are secure, controlled, and resistant to abuse — not just functionally correct.
@@ -301,7 +301,7 @@ const AiApiAst = () => {
                   <div className="space-y-2">
                     {combo.modules.map((module, idx) => (
                       <div key={idx} className="flex items-center gap-2 text-white/80 text-sm">
-                        <img src="/static/icons/shield_tick_blue.svg" alt="" className="w-4 h-4" />
+                        <img src="/icons/shield_tick_blue.svg" alt="" className="w-4 h-4" />
                         <span>{module}</span>
                       </div>
                     ))}
@@ -327,7 +327,7 @@ const AiApiAst = () => {
               <div className="absolute inset-0 bg-gradient-to-br from-blue/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
               <div className="relative z-10">
                 <div className="bg-blue/20 p-3 rounded-lg w-fit mb-4 group-hover:bg-blue/30 group-hover:scale-110 transition-all duration-300">
-                  <img src="/static/icons/code.svg" alt="" className="w-8 h-8" />
+                  <img src="/icons/code.svg" alt="" className="w-8 h-8" />
                 </div>
                 <h3 className="text-xl font-bebas text-white mb-2 group-hover:text-blue transition-colors">Web/API Pentest</h3>
                 <p className="text-white/70 text-sm">Traditional API security testing</p>
@@ -340,7 +340,7 @@ const AiApiAst = () => {
               <div className="absolute inset-0 bg-gradient-to-br from-blue/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
               <div className="relative z-10">
                 <div className="bg-blue/20 p-3 rounded-lg w-fit mb-4 group-hover:bg-blue/30 group-hover:scale-110 transition-all duration-300">
-                  <img src="/static/images/llm-ast-icon.png" alt="" className="w-8 h-8" />
+                  <img src="/images/llm-ast-icon.png" alt="" className="w-8 h-8" />
                 </div>
                 <h3 className="text-xl font-bebas text-white mb-2 group-hover:text-blue transition-colors">LLM AST</h3>
                 <p className="text-white/70 text-sm">Model layer security testing</p>
@@ -353,7 +353,7 @@ const AiApiAst = () => {
               <div className="absolute inset-0 bg-gradient-to-br from-blue/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
               <div className="relative z-10">
                 <div className="bg-blue/20 p-3 rounded-lg w-fit mb-4 group-hover:bg-blue/30 group-hover:scale-110 transition-all duration-300">
-                  <img src="/static/images/rag-ast-icon.png" alt="" className="w-8 h-8" />
+                  <img src="/images/rag-ast-icon.png" alt="" className="w-8 h-8" />
                 </div>
                 <h3 className="text-xl font-bebas text-white mb-2 group-hover:text-blue transition-colors">RAG AST</h3>
                 <p className="text-white/70 text-sm">Retrieval layer security</p>

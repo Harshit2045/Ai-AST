@@ -36,11 +36,11 @@ const WhyChooseEntersoft = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
           {features.map((feature, index) => {
             const icons = [
-              '/static/icons/light_bulb_blue.svg',
-              '/static/icons/target.svg',
-              '/static/icons/shield_tick_blue.svg',
-              '/static/icons/check_icon.svg',
-              '/static/icons/security_icon.svg',
+              '/icons/light_bulb_blue.svg',
+              '/icons/target.svg',
+              '/icons/shield_tick_blue.svg',
+              '/icons/check_icon.svg',
+              '/icons/security_icon.svg',
             ]
             return (
               <div

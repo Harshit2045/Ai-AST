@@ -4,14 +4,14 @@ import CtaBanner from '../components/CtaBanner'
 
 const AiAst = () => {
   const modules = [
-    { name: 'Web / API Pentest', purpose: 'Secure AI-enabled applications', icon: '/static/icons/code.svg', to: '/web-api-pentest' },
-    { name: 'RAG AST', purpose: 'Secure retrieval & vector databases', icon: '/static/images/rag-ast-icon.png', to: '/rag-ast' },
-    { name: 'LLM AST', purpose: 'Secure prompts, outputs, reasoning', icon: '/static/images/llm-ast-icon.png', to: '/llm-ast' },
-    { name: 'ML AST', purpose: 'Secure ML predictions & models', icon: '/static/icons/tuner.svg', to: '/ml-ast' },
-    { name: 'Agent AST', purpose: 'Secure autonomous AI actions', icon: '/static/icons/terminal.svg', to: '/agentic-ast' },
-    { name: 'AI API AST', purpose: 'Secure inference & abuse vectors', icon: '/static/icons/lock_blue.svg', to: '/ai-api-ast' },
-    { name: 'AI Supply Chain', purpose: 'Secure models, data, dependencies', icon: '/static/icons/refresh.svg', to: '/ai-supply-chain-ast' },
-    { name: 'AI Governance Audit', purpose: 'Compliance & risk readiness', icon: '/static/icons/doc.svg', to: '/ai-governance-audit' },
+    { name: 'Web / API Pentest', purpose: 'Secure AI-enabled applications', icon: '/icons/code.svg', to: '/web-api-pentest' },
+    { name: 'RAG AST', purpose: 'Secure retrieval & vector databases', icon: '/images/rag-ast-icon.png', to: '/rag-ast' },
+    { name: 'LLM AST', purpose: 'Secure prompts, outputs, reasoning', icon: '/images/llm-ast-icon.png', to: '/llm-ast' },
+    { name: 'ML AST', purpose: 'Secure ML predictions & models', icon: '/icons/tuner.svg', to: '/ml-ast' },
+    { name: 'Agent AST', purpose: 'Secure autonomous AI actions', icon: '/icons/terminal.svg', to: '/agentic-ast' },
+    { name: 'AI API AST', purpose: 'Secure inference & abuse vectors', icon: '/icons/lock_blue.svg', to: '/ai-api-ast' },
+    { name: 'AI Supply Chain', purpose: 'Secure models, data, dependencies', icon: '/icons/refresh.svg', to: '/ai-supply-chain-ast' },
+    { name: 'AI Governance Audit', purpose: 'Compliance & risk readiness', icon: '/icons/doc.svg', to: '/ai-governance-audit' },
   ]
 
   const scenarios = [
@@ -42,7 +42,7 @@ const AiAst = () => {
       <section
         className="min-h-[70vh] flex items-center px-6 md:px-12 lg:px-24 py-16 relative overflow-hidden"
         style={{
-          backgroundImage: 'url(/static/images/Aiast-header2.png)',
+          backgroundImage: 'url(/images/Aiast-header2.png)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
@@ -63,7 +63,7 @@ const AiAst = () => {
               Request AI-AST Assessment
             </Link>
             <a
-              href="/static/docs/Brochure.pdf"
+              href="/docs/Brochure.pdf"
               target="_blank"
               rel="noreferrer"
               className="cyber-button inline-flex items-center justify-center"
@@ -72,7 +72,7 @@ const AiAst = () => {
               Download Brochure (PDF)
             </a>
             <a
-              href="/static/docs/AI-AST.pdf"
+              href="/docs/AI-AST.pdf"
               target="_blank"
               rel="noreferrer"
               className="cyber-button inline-flex items-center justify-center"
@@ -103,7 +103,7 @@ const AiAst = () => {
           </div>
           <div className="bg-darker-blue border border-white/10 rounded-lg p-6 relative overflow-hidden">
             <div className="absolute top-0 right-0 opacity-10">
-              <img src="/static/icons/security_icon.svg" alt="" className="w-40 h-40" />
+              <img src="/icons/security_icon.svg" alt="" className="w-40 h-40" />
             </div>
             <h3 className="text-2xl font-bebas text-white">The AI Attack Surface</h3>
             <ul className="mt-4 space-y-2 text-white/80 list-disc pl-6 relative z-10">

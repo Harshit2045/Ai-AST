@@ -46,19 +46,19 @@ const Header = () => {
         className="absolute top-20 left-10 opacity-20 animate-pulse transition-transform duration-1000"
         style={{ transform: `translate(${mousePosition.x * 0.1}px, ${mousePosition.y * 0.1}px)` }}
       >
-        <img src="/static/icons/shield_tick_blue.svg" alt="" className="w-16 h-16 animate-spin-slow" />
+        <img src="/icons/shield_tick_blue.svg" alt="" className="w-16 h-16 animate-spin-slow" />
       </div>
       <div 
         className="absolute bottom-20 right-10 opacity-20 animate-pulse delay-300 transition-transform duration-1000"
         style={{ transform: `translate(${-mousePosition.x * 0.1}px, ${-mousePosition.y * 0.1}px)` }}
       >
-        <img src="/static/icons/lock_blue.svg" alt="" className="w-16 h-16 animate-pulse" />
+        <img src="/icons/lock_blue.svg" alt="" className="w-16 h-16 animate-pulse" />
       </div>
       <div 
         className="absolute top-1/2 left-20 opacity-10 transition-transform duration-1000"
         style={{ transform: `translate(${mousePosition.x * 0.05}px, ${mousePosition.y * 0.05}px)` }}
       >
-        <img src="/static/icons/security_icon.svg" alt="" className="w-24 h-24" />
+        <img src="/icons/security_icon.svg" alt="" className="w-24 h-24" />
       </div>
 
       {/* Floating Icons with Parallax */}
@@ -66,13 +66,13 @@ const Header = () => {
         className="absolute top-1/4 right-20 opacity-30 animate-bounce transition-transform duration-1000"
         style={{ transform: `translate(${-mousePosition.x * 0.15}px, ${mousePosition.y * 0.15}px)` }}
       >
-        <img src="/static/icons/star_blue.svg" alt="" className="w-8 h-8" />
+        <img src="/icons/star_blue.svg" alt="" className="w-8 h-8" />
       </div>
       <div 
         className="absolute bottom-1/4 left-20 opacity-30 animate-bounce delay-500 transition-transform duration-1000"
         style={{ transform: `translate(${mousePosition.x * 0.15}px, ${-mousePosition.y * 0.15}px)` }}
       >
-        <img src="/static/icons/blue-star.svg" alt="" className="w-8 h-8" />
+        <img src="/icons/blue-star.svg" alt="" className="w-8 h-8" />
       </div>
 
       <div className="relative z-10 max-w-5xl">
@@ -80,7 +80,7 @@ const Header = () => {
         <div className="flex justify-center mb-6 group">
           <div className="flex items-center space-x-2 bg-gradient-to-r from-blue/20 via-blue/10 to-blue/20 backdrop-blur-md px-6 py-3 rounded-full border border-blue/30 hover:border-blue/60 hover:scale-110 hover:shadow-lg hover:shadow-blue/50 transition-all duration-500 cursor-pointer">
             <img 
-              src="/static/icons/shield_tick_blue.svg" 
+              src="/icons/shield_tick_blue.svg" 
               alt="" 
               className="w-6 h-6 group-hover:rotate-12 transition-transform duration-500" 
             />
@@ -105,9 +105,9 @@ const Header = () => {
         {/* Stats Row with Hover Effects */}
         <div className="flex flex-wrap justify-center gap-6 mb-8 fade-in">
           {[
-            { text: 'OWASP LLM Top 10', icon: '/static/icons/check_icon.svg' },
-            { text: 'NIST AI RMF 1.0', icon: '/static/icons/check_icon.svg' },
-            { text: 'ISO/IEC 42001', icon: '/static/icons/check_icon.svg' },
+            { text: 'OWASP LLM Top 10', icon: '/icons/check_icon.svg' },
+            { text: 'NIST AI RMF 1.0', icon: '/icons/check_icon.svg' },
+            { text: 'ISO/IEC 42001', icon: '/icons/check_icon.svg' },
           ].map((stat, index) => (
             <div
               key={index}
@@ -139,7 +139,7 @@ const Header = () => {
       <div className="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce cursor-pointer group">
         <div className="relative">
           <img 
-            src="/static/icons/scroll_arrow.svg" 
+            src="/icons/scroll_arrow.svg" 
             alt="Scroll" 
             className="w-6 h-6 group-hover:scale-125 transition-transform duration-300" 
           />
